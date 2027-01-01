@@ -1,0 +1,101 @@
+product_id,product_name,category,vendor_id,unit_price,unit_cost,gst_rate_pct,stock_quantity,reorder_level
+PRD0001,Vayu Wireless Earbuds,Electronics,VEN0051,1799.00,1367.58,18,316,75
+PRD0002,Surya Bluetooth Speaker,Electronics,VEN0011,2499.00,1922.84,18,87,75
+PRD0003,Ganga Smart Watch,Electronics,VEN0031,3499.00,2702.08,18,405,50
+PRD0004,Nilgiri Power Bank 20000mAh,Electronics,VEN0061,1599.00,1168.01,18,169,30
+PRD0005,Sahyadri LED TV 43 inch,Electronics,VEN0031,24999.00,18936.09,18,598,75
+PRD0006,Kaveri Smartphone 5G,Electronics,VEN0021,15999.00,12079.46,18,199,20
+PRD0007,Himalaya Tablet 10 inch,Electronics,VEN0071,18999.00,14373.39,18,196,50
+PRD0008,Indus USB C Charger,Electronics,VEN0001,799.00,579.95,18,295,30
+PRD0009,Aravali Soundbar,Electronics,VEN0021,6999.00,5454.60,18,177,75
+PRD0010,Malabar WiFi Router,Electronics,VEN0011,2199.00,1621.79,18,459,75
+PRD0011,Surya Mixer Grinder 750W,Home Appliances,VEN0062,3299.00,2428.43,18,503,75
+PRD0012,Ganga Ceiling Fan 1200mm,Home Appliances,VEN0002,2199.00,1541.27,18,219,50
+PRD0013,Nilgiri Induction Cooktop,Home Appliances,VEN0002,2499.00,1943.67,18,558,30
+PRD0014,Sahyadri Air Cooler 50L,Home Appliances,VEN0002,7499.00,5687.30,18,269,30
+PRD0015,Kaveri Water Purifier,Home Appliances,VEN0052,11999.00,8706.33,18,120,75
+PRD0016,Himalaya Steam Iron,Home Appliances,VEN0082,1299.00,974.87,18,186,20
+PRD0017,Indus Electric Kettle,Home Appliances,VEN0002,999.00,723.61,18,312,75
+PRD0018,Aravali Microwave Oven,Home Appliances,VEN0082,8999.00,6759.81,18,360,75
+PRD0019,Malabar Washing Machine 7kg,Home Appliances,VEN0022,16999.00,12381.15,18,516,50
+PRD0020,Vayu Refrigerator 253L,Home Appliances,VEN0032,25999.00,18520.12,18,428,20
+PRD0021,Ganga Cotton Kurta,Fashion,VEN0033,899.00,473.15,12,149,30
+PRD0022,Nilgiri Banarasi Silk Saree,Fashion,VEN0003,4499.00,2476.34,12,188,20
+PRD0023,Sahyadri Denim Jeans,Fashion,VEN0053,1499.00,837.09,12,53,75
+PRD0024,Kaveri Formal Shirt,Fashion,VEN0043,1199.00,674.32,12,64,20
+PRD0025,Himalaya Anarkali Suit,Fashion,VEN0013,2299.00,1275.11,12,35,20
+PRD0026,Indus Sports Shoes,Fashion,VEN0013,2499.00,1346.98,12,404,20
+PRD0027,Aravali Leather Wallet,Fashion,VEN0083,699.00,369.20,12,171,30
+PRD0028,Malabar Kolhapuri Chappal,Fashion,VEN0003,799.00,424.57,12,118,50
+PRD0029,Vayu Winter Jacket,Fashion,VEN0093,2999.00,1653.86,12,155,75
+PRD0030,Surya Cotton T Shirt,Fashion,VEN0013,499.00,272.09,12,135,50
+PRD0031,Nilgiri Basmati Rice 5kg,Grocery,VEN0014,649.00,545.04,5,524,30
+PRD0032,Sahyadri Toor Dal 1kg,Grocery,VEN0094,179.00,140.02,5,284,30
+PRD0033,Kaveri Mustard Oil 1L,Grocery,VEN0054,189.00,157.21,5,317,30
+PRD0034,Himalaya Assam Tea 1kg,Grocery,VEN0004,520.00,424.60,5,227,75
+PRD0035,Indus Filter Coffee 500g,Grocery,VEN0054,340.00,267.13,5,28,20
+PRD0036,Aravali Wheat Atta 10kg,Grocery,VEN0014,479.00,404.65,5,520,30
+PRD0037,Malabar Desi Ghee 1L,Grocery,VEN0014,699.00,586.67,5,91,20
+PRD0038,Vayu Masala Combo Pack,Grocery,VEN0044,399.00,329.58,5,482,50
+PRD0039,Surya Wild Honey 500g,Grocery,VEN0044,299.00,241.68,5,117,30
+PRD0040,Ganga Mixed Dry Fruits 500g,Grocery,VEN0004,749.00,634.00,5,383,50
+PRD0041,Sahyadri Herbal Shampoo,Personal Care,VEN0065,349.00,220.41,18,112,20
+PRD0042,Kaveri Neem Face Wash,Personal Care,VEN0005,199.00,127.36,18,189,50
+PRD0043,Himalaya Sandalwood Soap Pack,Personal Care,VEN0055,240.00,154.36,18,289,20
+PRD0044,Indus Aloe Vera Gel,Personal Care,VEN0055,225.00,143.38,18,202,20
+PRD0045,Aravali Hair Oil 300ml,Personal Care,VEN0065,275.00,166.75,18,482,50
+PRD0046,Malabar Sunscreen SPF50,Personal Care,VEN0065,449.00,281.94,18,504,75
+PRD0047,Vayu Beard Trimmer,Personal Care,VEN0025,1299.00,759.93,18,75,30
+PRD0048,Surya Hair Dryer,Personal Care,VEN0015,1199.00,728.46,18,509,75
+PRD0049,Ganga Body Lotion,Personal Care,VEN0025,325.00,202.18,18,382,20
+PRD0050,Nilgiri Toothpaste Combo,Personal Care,VEN0025,210.00,128.63,18,514,20
+PRD0051,Kaveri Study Table,Furniture,VEN0066,4999.00,3341.13,18,79,50
+PRD0052,Himalaya Office Chair,Furniture,VEN0056,5499.00,3483.11,18,552,30
+PRD0053,Indus Bookshelf,Furniture,VEN0056,3999.00,2698.36,18,112,75
+PRD0054,Aravali Queen Size Bed,Furniture,VEN0036,18999.00,12762.11,18,409,30
+PRD0055,Malabar 3 Seater Sofa,Furniture,VEN0086,22999.00,16218.72,18,70,20
+PRD0056,Vayu Coffee Table,Furniture,VEN0026,3499.00,2357.12,18,495,75
+PRD0057,Surya Wardrobe 3 Door,Furniture,VEN0026,14999.00,9577.00,18,518,50
+PRD0058,Ganga Shoe Rack,Furniture,VEN0036,1999.00,1318.14,18,299,20
+PRD0059,Nilgiri Dining Table Set,Furniture,VEN0086,19999.00,13010.81,18,402,75
+PRD0060,Sahyadri Bean Bag,Furniture,VEN0036,1499.00,957.61,18,469,75
+PRD0061,Himalaya Notebook Pack of 6,Stationery,VEN0017,299.00,185.28,12,472,50
+PRD0062,Indus Gel Pen Box,Stationery,VEN0017,150.00,94.29,12,33,20
+PRD0063,Aravali Scientific Calculator,Stationery,VEN0067,899.00,528.33,12,585,20
+PRD0064,Malabar Office File Set,Stationery,VEN0017,349.00,214.64,12,326,30
+PRD0065,Vayu Whiteboard 3x2,Stationery,VEN0077,999.00,625.80,12,387,20
+PRD0066,Surya A4 Paper Ream,Stationery,VEN0037,320.00,198.01,12,354,75
+PRD0067,Ganga Art Colour Kit,Stationery,VEN0057,549.00,334.64,12,131,20
+PRD0068,Nilgiri Desk Organizer,Stationery,VEN0037,449.00,250.61,12,378,50
+PRD0069,Sahyadri Stapler Set,Stationery,VEN0087,199.00,118.52,12,123,20
+PRD0070,Kaveri Laptop Backpack,Stationery,VEN0027,1399.00,830.24,12,434,20
+PRD0071,Indus Cricket Bat Kashmir Willow,Sports,VEN0048,1899.00,1238.43,12,207,20
+PRD0072,Aravali Football Size 5,Sports,VEN0068,699.00,434.30,12,210,50
+PRD0073,Malabar Badminton Racket Pair,Sports,VEN0018,1299.00,861.96,12,62,20
+PRD0074,Vayu Yoga Mat,Sports,VEN0078,599.00,383.47,12,531,30
+PRD0075,Surya Dumbbell Set 10kg,Sports,VEN0078,1799.00,1088.10,12,64,75
+PRD0076,Ganga Carrom Board,Sports,VEN0098,1599.00,1026.83,12,535,30
+PRD0077,Nilgiri Skipping Rope,Sports,VEN0098,199.00,122.99,12,146,20
+PRD0078,Sahyadri Cycling Helmet,Sports,VEN0068,999.00,655.13,12,344,75
+PRD0079,Kaveri Table Tennis Kit,Sports,VEN0068,849.00,578.08,12,269,50
+PRD0080,Himalaya Chess Set,Sports,VEN0068,499.00,339.15,12,316,75
+PRD0081,Aravali Pressure Cooker 5L,Kitchenware,VEN0029,2199.00,1332.18,12,539,50
+PRD0082,Malabar Non Stick Tawa,Kitchenware,VEN0089,799.00,528.38,12,581,30
+PRD0083,Vayu Stainless Steel Dinner Set,Kitchenware,VEN0039,2999.00,1833.31,12,312,50
+PRD0084,Surya Copper Water Bottle,Kitchenware,VEN0029,699.00,468.73,12,197,50
+PRD0085,Ganga Kadai with Lid,Kitchenware,VEN0019,1099.00,718.34,12,590,75
+PRD0086,Nilgiri Knife Set,Kitchenware,VEN0099,599.00,382.78,12,442,50
+PRD0087,Sahyadri Lunch Box Steel,Kitchenware,VEN0069,549.00,360.85,12,550,20
+PRD0088,Kaveri Casserole Set,Kitchenware,VEN0009,1199.00,748.72,12,69,20
+PRD0089,Himalaya Glass Jar Set,Kitchenware,VEN0039,649.00,399.59,12,179,50
+PRD0090,Indus Idli Maker,Kitchenware,VEN0049,899.00,545.19,12,78,50
+PRD0091,Malabar Building Blocks Set,Toys and Baby,VEN0040,799.00,489.19,12,48,50
+PRD0092,Vayu Remote Control Car,Toys and Baby,VEN0080,1499.00,847.50,12,590,30
+PRD0093,Surya Soft Teddy Bear,Toys and Baby,VEN0090,699.00,409.61,12,538,50
+PRD0094,Ganga Educational Puzzle,Toys and Baby,VEN0010,349.00,218.02,12,411,75
+PRD0095,Nilgiri Baby Diaper Pack,Toys and Baby,VEN0060,899.00,564.16,12,70,20
+PRD0096,Sahyadri Feeding Bottle,Toys and Baby,VEN0050,299.00,171.21,12,468,30
+PRD0097,Kaveri Kids Tricycle,Toys and Baby,VEN0060,2499.00,1530.31,12,574,30
+PRD0098,Himalaya Doll House,Toys and Baby,VEN0040,1899.00,1099.86,12,196,20
+PRD0099,Indus Baby Stroller,Toys and Baby,VEN0030,5999.00,3763.16,12,541,20
+PRD0100,Aravali Board Game Ludo Deluxe,Toys and Baby,VEN0070,399.00,223.81,12,300,50

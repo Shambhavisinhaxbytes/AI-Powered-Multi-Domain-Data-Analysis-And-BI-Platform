@@ -1,0 +1,201 @@
+vendor_id,vendor_name,vendor_type,vendor_category,contact_person,email,phone,gstin,city,state,onboarding_date,vendor_status
+VEN0001,Shree Ganesh Solutions Ahmedabad,Product Supplier,Electronics,Karthik Sinha,vendor0001@example.com,7542621108,24CUNPA2535B1Z8,Ahmedabad,Gujarat,2020-02-12,Active
+VEN0002,Sagar Associates Jaipur,Product Supplier,Home Appliances,Ishita Kumar,vendor0002@example.com,8109747451,08VAVTH3547B1Z1,Jaipur,Rajasthan,2021-01-05,Active
+VEN0003,Trimurti Solutions,Product Supplier,Fashion,Shruti Rao,vendor0003@example.com,7756528252,,Indore,Madhya Pradesh,2022-09-16,Active
+VEN0004,Sunrise Enterprises,Product Supplier,Grocery,Amit Joshi,vendor0004@example.com,6654049436,07GRJJE5374P1Z8,Delhi,Delhi,2023-02-02,Active
+VEN0005,Annapurna Associates Delhi,Product Supplier,Personal Care,Nandini Shah,vendor0005@example.com,9287484583,,Delhi,Delhi,2022-03-07,Active
+VEN0006,Royal Distributors,Product Supplier,Furniture,Diya Pillai,vendor0006@example.com,9388690725,23LGFNG8019H1Z2,Bhopal,Madhya Pradesh,2021-11-09,Active
+VEN0007,Everest Traders,Product Supplier,Stationery,Suresh Pillai,vendor0007@example.com,8594021782,33DSPJP8668H1Z0,Chennai,Tamil Nadu,2022-10-25,Active
+VEN0008,Kohinoor Solutions,Product Supplier,Sports,Joseph Patel,vendor0008@example.com,6934712197,08GDATT9201B1Z8,Jaipur,Rajasthan,2022-06-01,Active
+VEN0009,Apex Industries,Product Supplier,Kitchenware,Lakshmi Sharma,vendor0009@example.com,6258633898,07PMCJZ6038B1Z1,Delhi,Delhi,2019-06-25,Active
+VEN0010,Maruti Industries Lucknow,Product Supplier,Toys and Baby,Neha Jain,vendor0010@example.com,8428414718,09DNPZY4295P1Z5,Lucknow,Uttar Pradesh,2021-06-16,Active
+VEN0011,Annapurna Enterprises Kochi,Product Supplier,Electronics,Rohan Banerjee,vendor0011@example.com,6972187337,,Kochi,Kerala,2020-11-07,Active
+VEN0012,Lakshmi Solutions,Product Supplier,Home Appliances,Manish Jain,vendor0012@example.com,6104078666,27DYPLV7669B1Z5,Mumbai,Maharashtra,2021-05-17,Active
+VEN0013,Mahavir Traders,Product Supplier,Fashion,Fatima Patel,vendor0013@example.com,7452991960,36BTVCE9786F1Z7,Hyderabad,Telangana,2020-05-26,Active
+VEN0014,Maruti Exports,Product Supplier,Grocery,Aisha Patel,vendor0014@example.com,9521453189,23BZWZY4872B1Z6,Bhopal,Madhya Pradesh,2019-05-01,Active
+VEN0015,Shree Ganesh Associates Pune,Product Supplier,Personal Care,Kavya Das,vendor0015@example.com,8233754555,27KZZNT3536B1Z9,Pune,Maharashtra,2023-02-15,Active
+VEN0016,Mahavir Agencies Coimbatore,Product Supplier,Furniture,Ishita Yadav,vendor0016@example.com,6725003955,33MWDZB4044A1Z6,Coimbatore,Tamil Nadu,2019-09-03,Active
+VEN0017,Pioneer Distributors,Product Supplier,Stationery,Aditya Choudhary,vendor0017@example.com,8424971817,03BSPHF6147B1Z4,Ludhiana,Punjab,2021-07-25,Active
+VEN0018,Everest Enterprises Bengaluru,Product Supplier,Sports,Swati Mishra,vendor0018@example.com,8306002884,29ZBEGY2127B1Z8,Bengaluru,Karnataka,2022-12-11,Active
+VEN0019,Ashoka Traders,Product Supplier,Kitchenware,Aisha Das,vendor0019@example.com,8649431082,29YCXGX3546C1Z5,Bengaluru,Karnataka,2020-02-21,Active
+VEN0020,Jai Hind Exports Surat,Product Supplier,Toys and Baby,Arjun Gupta,vendor0020@example.com,9592362342,24RWBHD5291B1Z8,Surat,Gujarat,2019-01-20,Active
+VEN0021,Sagar Industries,Product Supplier,Electronics,Rakesh Mishra,vendor0021@example.com,7732363533,27NKAJY1653C1Z1,Pune,Maharashtra,2020-12-25,Active
+VEN0022,Navkar Industries,Product Supplier,Home Appliances,Imran Ansari,vendor0022@example.com,7286480450,09DVEKE6442F1Z1,Kanpur,Uttar Pradesh,2021-02-22,Active
+VEN0023,Deccan Distributors Bhopal,Product Supplier,Fashion,Kavya Mehta,vendor0023@example.com,6830353157,23HVFAE6378C1Z8,Bhopal,Madhya Pradesh,2021-03-29,Active
+VEN0024,Vishwakarma Agencies,Product Supplier,Grocery,Sandeep Kumar,vendor0024@example.com,6413600440,24EZGCK6139F1Z3,Surat,Gujarat,2020-06-05,Active
+VEN0025,Navkar Traders,Product Supplier,Personal Care,Shreya Ghosh,vendor0025@example.com,8712306873,27TUSJB6409H1Z4,Mumbai,Maharashtra,2021-11-04,Active
+VEN0026,Navkar Agencies Bengaluru,Product Supplier,Furniture,Ganesh Jain,vendor0026@example.com,6326283245,29CKYSX5930F1Z6,Bengaluru,Karnataka,2023-05-29,Active
+VEN0027,Ashoka Agencies Kolkata,Product Supplier,Stationery,Pooja Ghosh,vendor0027@example.com,8100273738,19ELXVD2389C1Z3,Kolkata,West Bengal,2022-10-09,Active
+VEN0028,Om Sai Industries Bengaluru,Product Supplier,Sports,Imran Yadav,vendor0028@example.com,9261976301,29RULXP7291F1Z0,Bengaluru,Karnataka,2023-03-18,Active
+VEN0029,Sai Krishna Associates Indore,Product Supplier,Kitchenware,Payal Khan,vendor0029@example.com,8810943524,23LNYCD8612P1Z9,Indore,Madhya Pradesh,2023-07-28,Active
+VEN0030,Konark Associates,Product Supplier,Toys and Baby,Aisha Rao,vendor0030@example.com,9672966010,08XULFF5543H1Z7,Jaipur,Rajasthan,2019-06-08,Active
+VEN0031,Lakshmi Solutions Jaipur,Product Supplier,Electronics,Shreya Gupta,vendor0031@example.com,9446434187,,Jaipur,Rajasthan,2023-09-02,Active
+VEN0032,Everest Associates Hyderabad,Product Supplier,Home Appliances,Varun Das,vendor0032@example.com,7524232414,36UWYKU9947H1Z6,Hyderabad,Telangana,2021-09-21,Active
+VEN0033,Royal Associates,Product Supplier,Fashion,Kavya Reddy,vendor0033@example.com,9145706210,27ZNXPS2375P1Z2,Mumbai,Maharashtra,2019-04-13,Active
+VEN0034,Royal Distributors Delhi,Product Supplier,Grocery,Joseph Deshmukh,vendor0034@example.com,6375767056,07XGYKW8705A1Z1,Delhi,Delhi,2023-05-19,Active
+VEN0035,Balaji Traders,Product Supplier,Personal Care,Pranav Thomas,vendor0035@example.com,8823450567,21ADCSN4571F1Z9,Bhubaneswar,Odisha,2022-05-28,Active
+VEN0036,Sagar Enterprises,Product Supplier,Furniture,Vikram Das,vendor0036@example.com,7081600593,21CAHSZ7498P1Z3,Bhubaneswar,Odisha,2019-07-28,Active
+VEN0037,Pioneer Traders Jaipur,Product Supplier,Stationery,Sneha Ghosh,vendor0037@example.com,8682454310,08JMHWV2729F1Z7,Jaipur,Rajasthan,2022-12-19,Active
+VEN0038,National Solutions,Product Supplier,Sports,Shreya Deshmukh,vendor0038@example.com,9261846370,27MLTGW2419C1Z9,Pune,Maharashtra,2022-06-03,Active
+VEN0039,Royal Traders Surat,Product Supplier,Kitchenware,Farhan Nair,vendor0039@example.com,6554724287,24MJFGP5526H1Z1,Surat,Gujarat,2020-05-09,Active
+VEN0040,Deccan Distributors,Product Supplier,Toys and Baby,Fatima Shah,vendor0040@example.com,8508159580,08MVCFS6016P1Z5,Jaipur,Rajasthan,2021-05-21,Active
+VEN0041,Vishwakarma Agencies Ranchi,Product Supplier,Electronics,Kavya Kumar,vendor0041@example.com,7793070706,20HFTHU4033B1Z9,Ranchi,Jharkhand,2023-04-06,Active
+VEN0042,Sunrise Distributors Chennai,Product Supplier,Home Appliances,Ankit Sharma,vendor0042@example.com,9110152642,33TCBBG3068P1Z9,Chennai,Tamil Nadu,2020-08-05,Active
+VEN0043,Annapurna Agencies Hyderabad,Product Supplier,Fashion,Arjun Kumar,vendor0043@example.com,7870957171,36YLVKB1878B1Z4,Hyderabad,Telangana,2019-06-24,Active
+VEN0044,Sai Krishna Associates,Product Supplier,Grocery,Swati Singh,vendor0044@example.com,6654586204,20UJXGP8025C1Z1,Ranchi,Jharkhand,2023-04-12,Active
+VEN0045,Om Sai Solutions,Product Supplier,Personal Care,Vikram Singh,vendor0045@example.com,7309350265,07DBALP5771A1Z7,Delhi,Delhi,2019-05-26,Active
+VEN0046,Jai Hind Distributors Surat,Product Supplier,Furniture,Shreya Singh,vendor0046@example.com,8471537429,24RXWBD6039H1Z4,Surat,Gujarat,2022-12-04,Active
+VEN0047,Jai Hind Exports Hyderabad,Product Supplier,Stationery,Divya Verma,vendor0047@example.com,8618740490,,Hyderabad,Telangana,2023-03-29,Active
+VEN0048,Konark Exports,Product Supplier,Sports,Nikhil Mishra,vendor0048@example.com,6920983900,27LVZLK6260P1Z6,Nagpur,Maharashtra,2022-11-21,Active
+VEN0049,Kohinoor Associates,Product Supplier,Kitchenware,Aisha Verma,vendor0049@example.com,9443721204,,Chennai,Tamil Nadu,2021-11-27,Active
+VEN0050,Everest Exports,Product Supplier,Toys and Baby,Arjun Iyer,vendor0050@example.com,7762123506,29GDGXM1472P1Z8,Bengaluru,Karnataka,2019-01-29,Active
+VEN0051,Maruti Distributors,Product Supplier,Electronics,Sandeep Rao,vendor0051@example.com,9507042130,33YRDYG5479F1Z8,Coimbatore,Tamil Nadu,2019-10-24,Active
+VEN0052,Trimurti Industries,Product Supplier,Home Appliances,Sourav Deshmukh,vendor0052@example.com,8899232921,29VKYMV5634P1Z7,Mysuru,Karnataka,2023-11-08,Active
+VEN0053,Vishwakarma Exports Pune,Product Supplier,Fashion,Aisha Deshmukh,vendor0053@example.com,9046865930,27NLHET7274B1Z7,Pune,Maharashtra,2022-12-15,Active
+VEN0054,Shakti Associates,Product Supplier,Grocery,Fatima Reddy,vendor0054@example.com,9016479358,04MAMPX8213A1Z6,Chandigarh,Chandigarh,2023-11-19,Active
+VEN0055,Bharat Enterprises Ahmedabad,Product Supplier,Personal Care,Harpreet Banerjee,vendor0055@example.com,8673020489,24RKBHS9742F1Z7,Ahmedabad,Gujarat,2023-11-22,Active
+VEN0056,Trimurti Enterprises Coimbatore,Product Supplier,Furniture,Mary Das,vendor0056@example.com,7745178074,33ZUKCR2646F1Z0,Coimbatore,Tamil Nadu,2019-04-05,Active
+VEN0057,Balaji Solutions Bengaluru,Product Supplier,Stationery,Sneha Reddy,vendor0057@example.com,7534366139,29FKSEE7267H1Z2,Bengaluru,Karnataka,2020-04-20,Active
+VEN0058,Shree Ganesh Exports,Product Supplier,Sports,Mary Jain,vendor0058@example.com,8490523712,36DLHPR7951P1Z3,Hyderabad,Telangana,2021-02-26,Active
+VEN0059,Sai Krishna Distributors Indore,Product Supplier,Kitchenware,Varun Mishra,vendor0059@example.com,6977767507,23GTAWK1132H1Z7,Indore,Madhya Pradesh,2023-09-02,Active
+VEN0060,Sunrise Distributors,Product Supplier,Toys and Baby,Varun Singh,vendor0060@example.com,6970022337,32RRSTS3240P1Z0,Kochi,Kerala,2020-09-24,Active
+VEN0061,Balaji Agencies,Product Supplier,Electronics,Rahul Das,vendor0061@example.com,8891713190,09HKEVX6994H1Z7,Kanpur,Uttar Pradesh,2023-07-10,Active
+VEN0062,Royal Enterprises Bengaluru,Product Supplier,Home Appliances,Rohan Reddy,vendor0062@example.com,9014945047,29UFSSK6992A1Z1,Bengaluru,Karnataka,2021-07-20,Active
+VEN0063,Mahavir Solutions,Product Supplier,Fashion,Nandini Mehta,vendor0063@example.com,6682259766,29CFAXN4626P1Z4,Bengaluru,Karnataka,2022-08-22,Active
+VEN0064,Bharat Traders,Product Supplier,Grocery,Ankit Yadav,vendor0064@example.com,7950705815,36CFNJJ9850F1Z1,Hyderabad,Telangana,2023-09-04,Active
+VEN0065,Navkar Solutions Chennai,Product Supplier,Personal Care,Rakesh Iyer,vendor0065@example.com,8065015165,33LYWCS9920P1Z3,Chennai,Tamil Nadu,2019-09-08,Active
+VEN0066,Annapurna Enterprises,Product Supplier,Furniture,Fatima Pillai,vendor0066@example.com,7629624046,21PAVFC4362A1Z3,Bhubaneswar,Odisha,2020-11-03,Active
+VEN0067,Trimurti Traders Kanpur,Product Supplier,Stationery,Suresh Reddy,vendor0067@example.com,8016944811,09NVCWD6869B1Z0,Kanpur,Uttar Pradesh,2019-09-17,Active
+VEN0068,Konark Enterprises,Product Supplier,Sports,Neha Rao,vendor0068@example.com,8491819409,09UMCMY1710P1Z0,Lucknow,Uttar Pradesh,2019-05-05,Active
+VEN0069,Deccan Exports Ranchi,Product Supplier,Kitchenware,Rahul Banerjee,vendor0069@example.com,8487173220,20PBGRN6327F1Z6,Ranchi,Jharkhand,2019-07-23,Active
+VEN0070,Sai Krishna Distributors Patna,Product Supplier,Toys and Baby,Deepak Kulkarni,vendor0070@example.com,7737468465,10HLKCK5176C1Z1,Patna,Bihar,2019-07-06,Active
+VEN0071,Maruti Associates Bhagalpur,Product Supplier,Electronics,Komal Mehta,vendor0071@example.com,8938028775,10VNPNH3002F1Z6,Bhagalpur,Bihar,2023-11-13,Active
+VEN0072,Balaji Solutions,Product Supplier,Home Appliances,Varun Patel,vendor0072@example.com,8616435189,04PESFC7022A1Z6,Chandigarh,Chandigarh,2023-09-27,Active
+VEN0073,Kohinoor Solutions Kolkata,Product Supplier,Fashion,Sourav Shah,vendor0073@example.com,7795609471,19UYJED7566A1Z0,Kolkata,West Bengal,2019-07-07,Active
+VEN0074,Om Sai Associates Lucknow,Product Supplier,Grocery,Joseph Nair,vendor0074@example.com,7810069356,09JTUPB1861B1Z1,Lucknow,Uttar Pradesh,2020-07-11,Active
+VEN0075,Navkar Exports,Product Supplier,Personal Care,Priya Kumar,vendor0075@example.com,8048766522,36EMHCS8972H1Z9,Hyderabad,Telangana,2019-04-23,Active
+VEN0076,Everest Solutions Mumbai,Product Supplier,Furniture,Sandeep Sharma,vendor0076@example.com,9925312439,27MKCNF6802A1Z6,Mumbai,Maharashtra,2019-02-08,Active
+VEN0077,Maruti Agencies,Product Supplier,Stationery,Simran Joshi,vendor0077@example.com,8094628740,36TKCAH8538P1Z1,Hyderabad,Telangana,2020-05-13,Active
+VEN0078,Shakti Enterprises Hyderabad,Product Supplier,Sports,Ankit Sinha,vendor0078@example.com,8376990466,36HHDMC9355B1Z2,Hyderabad,Telangana,2020-04-28,Active
+VEN0079,Jai Hind Distributors Mumbai,Product Supplier,Kitchenware,Suresh Deshmukh,vendor0079@example.com,8927978015,27UBYRL8354P1Z5,Mumbai,Maharashtra,2019-11-06,Active
+VEN0080,Deccan Exports,Product Supplier,Toys and Baby,Sourav Mishra,vendor0080@example.com,6660360225,36BMHLB5703A1Z6,Hyderabad,Telangana,2021-08-05,Active
+VEN0081,Mahavir Traders Kolkata,Product Supplier,Electronics,Simran Pillai,vendor0081@example.com,6541755366,19EPMZL6626P1Z0,Kolkata,West Bengal,2020-05-22,Active
+VEN0082,Annapurna Industries Jaipur,Product Supplier,Home Appliances,Ganesh Joshi,vendor0082@example.com,6599108439,08KHPVR2079C1Z4,Jaipur,Rajasthan,2020-05-31,Active
+VEN0083,Kohinoor Industries Jaipur,Product Supplier,Fashion,Ishita Ghosh,vendor0083@example.com,9690945624,08DJZTK2388C1Z2,Jaipur,Rajasthan,2022-10-04,Active
+VEN0084,Mahavir Enterprises,Product Supplier,Grocery,Sneha Khan,vendor0084@example.com,7147709679,08JJEEY8967B1Z4,Jaipur,Rajasthan,2023-09-26,Active
+VEN0085,Konark Traders,Product Supplier,Personal Care,Swati Reddy,vendor0085@example.com,9046914391,09PDESR3712P1Z3,Kanpur,Uttar Pradesh,2021-06-28,Active
+VEN0086,Everest Exports Ahmedabad,Product Supplier,Furniture,Imran Das,vendor0086@example.com,8835504321,24ZVXES8218F1Z8,Ahmedabad,Gujarat,2021-05-07,Active
+VEN0087,Om Sai Industries,Product Supplier,Stationery,Arjun Pillai,vendor0087@example.com,6819390458,18MJYTM3042C1Z7,Guwahati,Assam,2021-11-17,Active
+VEN0088,Navkar Enterprises,Product Supplier,Sports,Deepak Thomas,vendor0088@example.com,6402559419,27LJABM4862F1Z5,Pune,Maharashtra,2019-07-22,Active
+VEN0089,Ashoka Agencies,Product Supplier,Kitchenware,Karthik Verma,vendor0089@example.com,6972657073,,Bhagalpur,Bihar,2020-06-08,Active
+VEN0090,Bharat Associates Delhi,Product Supplier,Toys and Baby,Ganesh Singh,vendor0090@example.com,6678556450,07GBKVL2816F1Z3,Delhi,Delhi,2023-01-11,Active
+VEN0091,Lakshmi Associates Pune,Product Supplier,Electronics,Anjali Gupta,vendor0091@example.com,6419246503,27NJYNV9316H1Z0,Pune,Maharashtra,2022-07-25,Active
+VEN0092,Apex Solutions,Product Supplier,Home Appliances,Varun Gill,vendor0092@example.com,6378278218,29BFSCP6447B1Z2,Mysuru,Karnataka,2023-08-28,Active
+VEN0093,Annapurna Exports,Product Supplier,Fashion,Karthik Gupta,vendor0093@example.com,8553388913,09TYAEV1686C1Z8,Kanpur,Uttar Pradesh,2021-08-27,Active
+VEN0094,Everest Distributors Delhi,Product Supplier,Grocery,Arjun Ansari,vendor0094@example.com,8200593456,07SGVLK8204F1Z7,Delhi,Delhi,2021-01-22,Active
+VEN0095,Konark Solutions,Product Supplier,Personal Care,Shruti Kulkarni,vendor0095@example.com,8329097422,04BPVNH2311C1Z6,Chandigarh,Chandigarh,2019-12-08,Active
+VEN0096,Apex Exports Surat,Product Supplier,Furniture,Varun Choudhary,vendor0096@example.com,7033436988,24ZGZYB7655C1Z9,Surat,Gujarat,2022-10-20,Active
+VEN0097,Balaji Industries Kanpur,Product Supplier,Stationery,Fatima Mehta,vendor0097@example.com,9819355714,,Kanpur,Uttar Pradesh,2019-10-09,Active
+VEN0098,Shakti Agencies,Product Supplier,Sports,Imran Patel,vendor0098@example.com,9230393232,33AEMYC5264P1Z4,Chennai,Tamil Nadu,2022-11-22,Active
+VEN0099,Deccan Distributors Chandigarh,Product Supplier,Kitchenware,Rohan Rao,vendor0099@example.com,8761863296,,Chandigarh,Chandigarh,2022-01-15,Active
+VEN0100,Sunrise Industries,Product Supplier,Toys and Baby,Payal Pillai,vendor0100@example.com,6387509692,29EJFZV4878F1Z5,Bengaluru,Karnataka,2021-08-15,Active
+VEN0101,Vishwakarma Industries,Service Provider,Rent,Rahul Gupta,vendor0101@example.com,8689705810,,Patna,Bihar,2021-08-12,Active
+VEN0102,Everest Industries,Service Provider,Utilities,Karthik Kulkarni,vendor0102@example.com,7371539452,29MWWMG3653C1Z8,Bengaluru,Karnataka,2020-08-04,Active
+VEN0103,Ashoka Solutions Delhi,Service Provider,Logistics,Ankit Choudhary,vendor0103@example.com,6886090690,07NMDYD6531H1Z1,Delhi,Delhi,2019-04-04,Active
+VEN0104,Jai Hind Distributors,Service Provider,Marketing,Priya Choudhary,vendor0104@example.com,9319367188,09RMRGZ8912B1Z0,Kanpur,Uttar Pradesh,2019-11-20,Active
+VEN0105,Om Sai Agencies,Service Provider,IT and Software,Farhan Ansari,vendor0105@example.com,6342648079,33TTWZD7070H1Z1,Chennai,Tamil Nadu,2020-07-01,Active
+VEN0106,Trimurti Associates Pune,Service Provider,Office Supplies,Vikram Thomas,vendor0106@example.com,9943900305,27HPHUM9433F1Z0,Pune,Maharashtra,2019-07-04,Active
+VEN0107,Lakshmi Distributors,Service Provider,Maintenance,Arjun Verma,vendor0107@example.com,9143811545,33GPWSG1133A1Z5,Chennai,Tamil Nadu,2023-04-14,Active
+VEN0108,Balaji Distributors Mumbai,Service Provider,Travel,Ganesh Gupta,vendor0108@example.com,6422950895,27JLNVR2946B1Z5,Mumbai,Maharashtra,2022-02-16,Active
+VEN0109,Om Sai Associates,Service Provider,Professional Services,Aditya Verma,vendor0109@example.com,8658276886,09DHLLP9446B1Z6,Lucknow,Uttar Pradesh,2022-06-16,Active
+VEN0110,Royal Exports,Service Provider,Packaging,Ankit Yadav,vendor0110@example.com,9285111130,29VJSZP1436H1Z9,Bengaluru,Karnataka,2022-03-28,Active
+VEN0111,Deccan Industries,Service Provider,Rent,Shruti Choudhary,vendor0111@example.com,6473561557,27UJVFP2800B1Z2,Mumbai,Maharashtra,2021-04-25,Active
+VEN0112,Konark Distributors,Service Provider,Utilities,Anjali Yadav,vendor0112@example.com,8655064741,36NHDXH6804P1Z3,Hyderabad,Telangana,2020-07-25,Active
+VEN0113,Sunrise Solutions,Service Provider,Logistics,Payal Shah,vendor0113@example.com,9961815464,07MMNYT5715A1Z5,Delhi,Delhi,2023-05-03,Active
+VEN0114,Sunrise Enterprises Bengaluru,Service Provider,Marketing,Pooja Pillai,vendor0114@example.com,6661078179,29FMENY5450B1Z3,Bengaluru,Karnataka,2020-05-11,Active
+VEN0115,Lakshmi Distributors Kochi,Service Provider,IT and Software,Priya Banerjee,vendor0115@example.com,9512656440,32TCUAN3587F1Z4,Kochi,Kerala,2020-10-19,Active
+VEN0116,Everest Enterprises,Service Provider,Office Supplies,Deepak Jain,vendor0116@example.com,9846066287,27TWAYK3880A1Z4,Mumbai,Maharashtra,2023-12-01,Active
+VEN0117,Trimurti Enterprises,Service Provider,Maintenance,Joseph Das,vendor0117@example.com,8207029662,29LRNXD9261F1Z5,Bengaluru,Karnataka,2019-11-29,Active
+VEN0118,Sagar Industries Ahmedabad,Service Provider,Travel,Joseph Gill,vendor0118@example.com,8093133974,24GSERR7643F1Z1,Ahmedabad,Gujarat,2020-01-14,Inactive
+VEN0119,Lakshmi Traders Chennai,Service Provider,Professional Services,Imran Rao,vendor0119@example.com,7066705490,33UYGTA6890P1Z7,Chennai,Tamil Nadu,2020-09-20,Active
+VEN0120,Sagar Solutions,Service Provider,Packaging,Nandini Das,vendor0120@example.com,9813198930,24JFZLL7121F1Z3,Surat,Gujarat,2023-04-10,Active
+VEN0121,Apex Enterprises,Service Provider,Rent,Sandeep Verma,vendor0121@example.com,6730461452,09WXEND9525F1Z9,Lucknow,Uttar Pradesh,2021-09-28,Active
+VEN0122,Balaji Exports Chennai,Service Provider,Utilities,Priya Rao,vendor0122@example.com,7620956992,,Chennai,Tamil Nadu,2021-05-17,Active
+VEN0123,Balaji Enterprises,Service Provider,Logistics,Neha Verma,vendor0123@example.com,9481613078,27GEDRT7887C1Z6,Mumbai,Maharashtra,2021-02-08,Active
+VEN0124,Apex Enterprises Bhubaneswar,Service Provider,Marketing,Shreya Joshi,vendor0124@example.com,9571159367,21NTFAA5888F1Z3,Bhubaneswar,Odisha,2020-05-21,Active
+VEN0125,Om Sai Enterprises Pune,Service Provider,IT and Software,Anjali Kulkarni,vendor0125@example.com,6262781292,27RYXFB1550F1Z6,Pune,Maharashtra,2021-06-17,Active
+VEN0126,Everest Traders Delhi,Service Provider,Office Supplies,Ganesh Singh,vendor0126@example.com,8940875214,07VTHPS6253B1Z8,Delhi,Delhi,2020-03-28,Active
+VEN0127,Navkar Exports Delhi,Service Provider,Maintenance,Varun Pillai,vendor0127@example.com,9258737619,07SVHKD7167B1Z4,Delhi,Delhi,2023-10-23,Active
+VEN0128,Balaji Associates,Service Provider,Travel,Aisha Khan,vendor0128@example.com,7055337035,10DFERY7079A1Z9,Patna,Bihar,2022-05-19,Active
+VEN0129,Everest Distributors Mumbai,Service Provider,Professional Services,Joseph Das,vendor0129@example.com,7425880424,27ZAYZC8846B1Z8,Mumbai,Maharashtra,2020-10-20,Active
+VEN0130,Vishwakarma Agencies Bengaluru,Service Provider,Packaging,Rakesh Khan,vendor0130@example.com,8335997460,29XLVTU6246B1Z9,Bengaluru,Karnataka,2023-11-05,Active
+VEN0131,Jai Hind Associates Pune,Service Provider,Rent,Pranav Banerjee,vendor0131@example.com,9776914430,27FPFNY6530C1Z7,Pune,Maharashtra,2021-08-01,Active
+VEN0132,National Industries,Service Provider,Utilities,Riya Nair,vendor0132@example.com,6820702588,,Patna,Bihar,2019-10-09,Active
+VEN0133,Sagar Industries Delhi,Service Provider,Logistics,Meera Rao,vendor0133@example.com,6571458801,07JRSRM8993A1Z0,Delhi,Delhi,2019-02-04,Active
+VEN0134,Sunrise Traders,Service Provider,Marketing,Payal Ghosh,vendor0134@example.com,8875329786,07KYEYN4948B1Z6,Delhi,Delhi,2019-06-11,Active
+VEN0135,Maruti Traders Hyderabad,Service Provider,IT and Software,Ananya Joshi,vendor0135@example.com,8607583925,36NBADM8109P1Z1,Hyderabad,Telangana,2021-12-17,Active
+VEN0136,Sagar Exports Delhi,Service Provider,Office Supplies,Rohan Ghosh,vendor0136@example.com,7630325223,07YXNAY6152A1Z6,Delhi,Delhi,2019-06-07,Active
+VEN0137,Pioneer Associates,Service Provider,Maintenance,Shreya Banerjee,vendor0137@example.com,6469319938,19JUVSB6666A1Z1,Kolkata,West Bengal,2020-11-28,Active
+VEN0138,Trimurti Associates,Service Provider,Travel,Farhan Sharma,vendor0138@example.com,7729816799,24RVLFN7150F1Z6,Ahmedabad,Gujarat,2019-06-25,Active
+VEN0139,Lakshmi Enterprises Bengaluru,Service Provider,Professional Services,Suresh Joshi,vendor0139@example.com,9386458467,29TRUHC1085C1Z1,Bengaluru,Karnataka,2019-09-29,Active
+VEN0140,Vishwakarma Associates Hyderabad,Service Provider,Packaging,Rahul Mehta,vendor0140@example.com,6778295151,36NPVWA7779F1Z3,Hyderabad,Telangana,2022-03-17,Active
+VEN0141,National Industries Surat,Service Provider,Rent,Sourav Yadav,vendor0141@example.com,7774059895,24DDGGV6916C1Z9,Surat,Gujarat,2022-06-16,Active
+VEN0142,Royal Exports Pune,Service Provider,Utilities,Fatima Choudhary,vendor0142@example.com,8789065340,27DHYEH7524C1Z7,Pune,Maharashtra,2022-03-25,Active
+VEN0143,Jai Hind Associates Bengaluru,Service Provider,Logistics,Simran Iyer,vendor0143@example.com,7470787423,29PNSNY8563P1Z1,Bengaluru,Karnataka,2023-08-05,Active
+VEN0144,Kohinoor Exports Patna,Service Provider,Marketing,Ankit Singh,vendor0144@example.com,9573772626,10FDKJL8851H1Z6,Patna,Bihar,2022-01-18,Active
+VEN0145,Sagar Enterprises Guwahati,Service Provider,IT and Software,Imran Ghosh,vendor0145@example.com,9113757100,,Guwahati,Assam,2020-06-13,Active
+VEN0146,Vishwakarma Distributors Lucknow,Service Provider,Office Supplies,Diya Rao,vendor0146@example.com,9988430392,09UPMHA2712C1Z1,Lucknow,Uttar Pradesh,2023-08-30,Active
+VEN0147,Sunrise Agencies Pune,Service Provider,Maintenance,Manish Khan,vendor0147@example.com,6024250578,27MLLTH5919A1Z1,Pune,Maharashtra,2022-10-18,Active
+VEN0148,Mahavir Distributors,Service Provider,Travel,Aisha Nair,vendor0148@example.com,9424753348,,Chandigarh,Chandigarh,2022-06-11,Active
+VEN0149,Navkar Associates Hyderabad,Service Provider,Professional Services,Manish Iyer,vendor0149@example.com,8350023635,36GTVPV9796B1Z1,Hyderabad,Telangana,2020-06-21,Active
+VEN0150,Apex Agencies,Service Provider,Packaging,Swati Nair,vendor0150@example.com,6256165519,33VTGRB3194C1Z2,Chennai,Tamil Nadu,2021-02-03,Active
+VEN0151,Navkar Industries Chennai,Service Provider,Rent,Shreya Shah,vendor0151@example.com,9665086407,,Chennai,Tamil Nadu,2021-01-05,Active
+VEN0152,Konark Exports Chennai,Service Provider,Utilities,Riya Kulkarni,vendor0152@example.com,6295121074,33TLDPV4613C1Z4,Chennai,Tamil Nadu,2019-12-11,Active
+VEN0153,Sai Krishna Enterprises Kolkata,Service Provider,Logistics,Shreya Thomas,vendor0153@example.com,6790261845,19ZNUUL4580F1Z3,Kolkata,West Bengal,2020-09-01,Active
+VEN0154,Jai Hind Agencies,Service Provider,Marketing,Rahul Rao,vendor0154@example.com,9178221407,27WCVET6744P1Z3,Mumbai,Maharashtra,2023-07-25,Active
+VEN0155,National Agencies,Service Provider,IT and Software,Ganesh Das,vendor0155@example.com,6297773877,27PYMXV3221F1Z2,Mumbai,Maharashtra,2022-12-07,Active
+VEN0156,Sagar Agencies,Service Provider,Office Supplies,Mary Joshi,vendor0156@example.com,8745932321,07MPGKL2525F1Z5,Delhi,Delhi,2021-07-20,Active
+VEN0157,Shree Ganesh Enterprises,Service Provider,Maintenance,Kavya Pillai,vendor0157@example.com,9288339233,29SJBNF8039B1Z4,Bengaluru,Karnataka,2020-11-22,Active
+VEN0158,Deccan Agencies,Service Provider,Travel,Arjun Verma,vendor0158@example.com,6459346003,27CVLCW8230F1Z2,Pune,Maharashtra,2023-12-12,Active
+VEN0159,Jai Hind Enterprises,Service Provider,Professional Services,Harpreet Gupta,vendor0159@example.com,6755590022,27JXDKH4836F1Z3,Pune,Maharashtra,2021-09-03,Active
+VEN0160,Konark Exports Kolkata,Service Provider,Packaging,Payal Banerjee,vendor0160@example.com,6110811807,19VZKDB7276A1Z4,Kolkata,West Bengal,2019-10-08,Active
+VEN0161,Bharat Industries Patna,Service Provider,Rent,Simran Sharma,vendor0161@example.com,9923377730,10RDJEU7745H1Z1,Patna,Bihar,2019-10-14,Active
+VEN0162,Royal Industries Kolkata,Service Provider,Utilities,Fatima Gupta,vendor0162@example.com,8220595661,19FPTGY1439P1Z8,Kolkata,West Bengal,2020-01-22,Active
+VEN0163,Balaji Distributors Bengaluru,Service Provider,Logistics,Sandeep Singh,vendor0163@example.com,9924291998,29MPNZZ6185B1Z6,Bengaluru,Karnataka,2021-01-18,Active
+VEN0164,Deccan Enterprises Nagpur,Service Provider,Marketing,Rohan Sharma,vendor0164@example.com,9753563434,27GABVM9209F1Z8,Nagpur,Maharashtra,2022-01-06,Active
+VEN0165,Shakti Enterprises Delhi,Service Provider,IT and Software,Sneha Sinha,vendor0165@example.com,7128250953,,Delhi,Delhi,2019-10-09,Active
+VEN0166,Apex Solutions Pune,Service Provider,Office Supplies,Karthik Sinha,vendor0166@example.com,6282340033,27UGXUA8034C1Z9,Pune,Maharashtra,2022-07-09,Active
+VEN0167,Apex Traders Hyderabad,Service Provider,Maintenance,Simran Nair,vendor0167@example.com,6047285340,36JFCPT4742P1Z0,Hyderabad,Telangana,2020-05-15,Active
+VEN0168,Bharat Industries,Service Provider,Travel,Aditya Jain,vendor0168@example.com,6613682070,29VTSFF6241C1Z8,Bengaluru,Karnataka,2022-10-10,Active
+VEN0169,Everest Solutions Nagpur,Service Provider,Professional Services,Aisha Rao,vendor0169@example.com,9829587172,27AENGR8600C1Z8,Nagpur,Maharashtra,2023-04-07,Active
+VEN0170,Navkar Traders Pune,Service Provider,Packaging,Varun Pillai,vendor0170@example.com,7568883968,27WXYAS6038A1Z6,Pune,Maharashtra,2021-10-04,Inactive
+VEN0171,Bharat Solutions Guwahati,Service Provider,Rent,Deepak Ansari,vendor0171@example.com,7684205125,18MTJZB2565H1Z1,Guwahati,Assam,2022-04-27,Active
+VEN0172,Bharat Distributors Hyderabad,Service Provider,Utilities,Farhan Gill,vendor0172@example.com,6166870811,36KWHLF4321B1Z7,Hyderabad,Telangana,2021-08-12,Active
+VEN0173,Apex Distributors Pune,Service Provider,Logistics,Kavya Kumar,vendor0173@example.com,8159261469,27WCVGT1660B1Z3,Pune,Maharashtra,2020-12-29,Active
+VEN0174,National Traders,Service Provider,Marketing,Pooja Jain,vendor0174@example.com,7140354421,27UFLVD1195A1Z6,Mumbai,Maharashtra,2021-02-01,Active
+VEN0175,Maruti Solutions,Service Provider,IT and Software,Rohan Sharma,vendor0175@example.com,6494989531,,Ludhiana,Punjab,2022-03-21,Active
+VEN0176,Deccan Traders Jaipur,Service Provider,Office Supplies,Sneha Nair,vendor0176@example.com,8535680789,08JXGLD5026P1Z8,Jaipur,Rajasthan,2021-09-08,Active
+VEN0177,Vishwakarma Traders,Service Provider,Maintenance,Ritu Mehta,vendor0177@example.com,6342392183,07MUHPH5430B1Z0,Delhi,Delhi,2023-07-19,Active
+VEN0178,Lakshmi Industries Mumbai,Service Provider,Travel,Anjali Singh,vendor0178@example.com,9380968571,27GVYBZ4594H1Z2,Mumbai,Maharashtra,2019-12-27,Active
+VEN0179,Mahavir Agencies,Service Provider,Professional Services,Vivaan Shah,vendor0179@example.com,8188502642,29TYNNE9064H1Z1,Bengaluru,Karnataka,2019-04-26,Active
+VEN0180,Konark Exports Delhi,Service Provider,Packaging,Swati Iyer,vendor0180@example.com,7629866807,07VHEVW1975A1Z2,Delhi,Delhi,2023-05-05,Active
+VEN0181,Apex Enterprises Chennai,Service Provider,Rent,Anjali Joshi,vendor0181@example.com,9697052007,33PHHZT8157P1Z8,Chennai,Tamil Nadu,2022-11-21,Active
+VEN0182,Apex Distributors,Service Provider,Utilities,Nikhil Joshi,vendor0182@example.com,6195508799,24HSCTY7415H1Z9,Ahmedabad,Gujarat,2020-03-28,Active
+VEN0183,Deccan Industries Mumbai,Service Provider,Logistics,Rohan Singh,vendor0183@example.com,6284769690,27HHRZV6500F1Z1,Mumbai,Maharashtra,2020-12-18,Active
+VEN0184,Shree Ganesh Traders Pune,Service Provider,Marketing,Shruti Kulkarni,vendor0184@example.com,7174651099,27ZXMJN2661F1Z0,Pune,Maharashtra,2020-08-26,Active
+VEN0185,Sai Krishna Enterprises Delhi,Service Provider,IT and Software,Ananya Nair,vendor0185@example.com,6463129902,07TNXCP8909P1Z2,Delhi,Delhi,2022-05-28,Active
+VEN0186,Sai Krishna Agencies Pune,Service Provider,Office Supplies,Pranav Kulkarni,vendor0186@example.com,6421875543,27TTTGG4891A1Z7,Pune,Maharashtra,2019-11-11,Active
+VEN0187,Ashoka Exports Mumbai,Service Provider,Maintenance,Vivaan Iyer,vendor0187@example.com,9960867381,27DGBWH7512F1Z1,Mumbai,Maharashtra,2022-08-07,Active
+VEN0188,Shakti Agencies Nagpur,Service Provider,Travel,Aditya Kumar,vendor0188@example.com,8867776836,27LGWND2584A1Z9,Nagpur,Maharashtra,2020-04-10,Active
+VEN0189,Kohinoor Exports,Service Provider,Professional Services,Imran Yadav,vendor0189@example.com,7129151674,10GKWAP9467H1Z7,Bhagalpur,Bihar,2019-12-21,Active
+VEN0190,Om Sai Distributors Nagpur,Service Provider,Packaging,Sneha Gupta,vendor0190@example.com,6093445007,27ZLZRW5225C1Z6,Nagpur,Maharashtra,2022-02-04,Active
+VEN0191,Annapurna Traders,Service Provider,Rent,Swati Mishra,vendor0191@example.com,6843687944,07NKKDP2641A1Z8,Delhi,Delhi,2023-12-08,Active
+VEN0192,Shakti Exports,Service Provider,Utilities,Neha Verma,vendor0192@example.com,7052925780,36DKRSK7484C1Z4,Hyderabad,Telangana,2021-02-01,Active
+VEN0193,Sunrise Solutions Patna,Service Provider,Logistics,Riya Ansari,vendor0193@example.com,8782542411,10TCWDZ8259C1Z1,Patna,Bihar,2020-01-20,Active
+VEN0194,Apex Traders,Service Provider,Marketing,Vikram Gupta,vendor0194@example.com,7939717965,04HMDWX1474B1Z0,Chandigarh,Chandigarh,2020-05-25,Active
+VEN0195,Apex Distributors Mumbai,Service Provider,IT and Software,Kavya Khan,vendor0195@example.com,9630157871,27KYSFM8308B1Z5,Mumbai,Maharashtra,2019-12-01,Active
+VEN0196,Sagar Enterprises Delhi,Service Provider,Office Supplies,Ananya Verma,vendor0196@example.com,9551131533,,Delhi,Delhi,2023-05-18,Inactive
+VEN0197,Trimurti Traders Surat,Service Provider,Maintenance,Divya Gill,vendor0197@example.com,8234300190,24YTTGX6713F1Z8,Surat,Gujarat,2023-08-16,Active
+VEN0198,Shree Ganesh Agencies,Service Provider,Travel,Divya Choudhary,vendor0198@example.com,8704503060,19GSMHG6327C1Z4,Kolkata,West Bengal,2020-01-21,Active
+VEN0199,Kohinoor Industries,Service Provider,Professional Services,Fatima Yadav,vendor0199@example.com,7736928463,09ZFKJA4111C1Z7,Kanpur,Uttar Pradesh,2022-10-07,Active
+VEN0200,National Industries Bengaluru,Service Provider,Packaging,Neha Reddy,vendor0200@example.com,6238642889,29UTNXY6499P1Z4,Bengaluru,Karnataka,2021-05-11,Active
